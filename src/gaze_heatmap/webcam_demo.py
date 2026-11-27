@@ -70,6 +70,8 @@ FULLSCREEN_CAPTURE_OVERLAY = r"""
   const stimulus = document.querySelector('#stimulus');
   const camera = document.querySelector('#camera');
   const result = document.querySelector('#result');
+  const dot = document.querySelector('#dot');
+  const label = document.querySelector('#label');
   let captureActive = false;
   function finishCapture() {
     if (!captureActive) return;
@@ -89,6 +91,9 @@ FULLSCREEN_CAPTURE_OVERLAY = r"""
     if (staleStream && staleStream.getTracks) staleStream.getTracks().forEach(track => track.stop());
     camera.pause();
     camera.srcObject = null;
+    stimulus.querySelectorAll('.scene-item').forEach(node => node.remove());
+    dot.hidden = true;
+    label.textContent = 'Starting a new session. Preparing calibration.';
     captureActive = true;
     result.textContent = 'Starting a new local capture session.';
     if (document.fullscreenElement !== stimulus && stimulus.requestFullscreen) stimulus.requestFullscreen().catch(() => {});
