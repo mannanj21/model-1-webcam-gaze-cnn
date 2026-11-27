@@ -1,0 +1,11 @@
+# CARS-free, webcam-compatible adaptation of the Frontiers CNN-LSTM.
+# The feature contract is documented in docs/frontiers-webcam-adaptation.md.
+seed: 2026
+min_valid_samples: 20
+labels:
+  positive: ASD
+  negative: TD
+frontiers_epochs: 20
+frontiers_batch_size: 32
+frontiers_learning_rate: 0.001
+frontiers_early_stopping_patience: 5

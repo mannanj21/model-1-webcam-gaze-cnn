@@ -1,0 +1,19 @@
+# Local Python environments and test state
+.venv/
+.pytest_cache/
+.pytest-work/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local datasets, trained weights, webcam captures, and generated reports
+data/prepared/
+artifacts/
+runs/
+*.pt
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

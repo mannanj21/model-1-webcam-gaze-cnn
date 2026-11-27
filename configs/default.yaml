@@ -1,0 +1,21 @@
+seed: 2026
+grid_size: 64
+baseline_grid_size: 16
+gaussian_sigma: 1.25
+min_valid_samples: 20
+test_size: 0.25
+labels:
+  positive: ASD
+  negative: TD
+cnn_epochs: 40
+cnn_batch_size: 16
+cnn_learning_rate: 0.001
+frontiers_epochs: 20
+frontiers_batch_size: 32
+frontiers_learning_rate: 0.001
+frontiers_early_stopping_patience: 5
+coordinate_columns:
+  x: x
+  y: y
+  width: screen_width
+  height: screen_height

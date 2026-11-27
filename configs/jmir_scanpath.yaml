@@ -1,0 +1,12 @@
+# JMIR/Cilia scanpath image protocol. Augmentation happens only after each
+# participant-disjoint train/test split, never before it.
+seed: 2026
+min_valid_samples: 20
+labels:
+  positive: ASD
+  negative: TD
+jmir_epochs: 12
+jmir_batch_size: 16
+jmir_learning_rate: 0.001
+jmir_image_size: 256
+jmir_augmentation_copies: 5
