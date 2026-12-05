@@ -31,6 +31,8 @@ Evaluation uses four participant-disjoint folds: every recording of a held-out c
 
 See [methodology.md](docs/methodology.md) for data selection, preprocessing, training, and webcam operation. See [references.md](docs/references.md) for papers considered.
 
+For every architecture tried, their metrics, their comparability limits, and labelled SVG plots, see [architecture-comparison.md](docs/architecture-comparison.md).
+
 ## Install
 
 ```powershell
